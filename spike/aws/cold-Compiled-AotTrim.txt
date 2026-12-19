@@ -1,0 +1,7 @@
+BunCompileSpike-Compiled-AotTrim #1 REPORT RequestId: 0c9b90db-e05e-4506-abc6-b38ab8c1d1c5	Duration: 23.39 ms	Billed Duration: 181 ms	Memory Size: 512 MB	Max Memory Used: 37 MB	Init Duration: 156.80 ms	
+BunCompileSpike-Compiled-AotTrim #2 REPORT RequestId: 76147396-414c-432b-9277-1b0811560668	Duration: 26.25 ms	Billed Duration: 179 ms	Memory Size: 512 MB	Max Memory Used: 39 MB	Init Duration: 152.16 ms	
+BunCompileSpike-Compiled-AotTrim #3 REPORT RequestId: 11650f7d-d379-4e70-b2e2-7feb88bec9bb	Duration: 24.39 ms	Billed Duration: 174 ms	Memory Size: 512 MB	Max Memory Used: 37 MB	Init Duration: 149.53 ms	
+BunCompileSpike-Compiled-AotTrim #4 REPORT RequestId: 96013d24-4336-493d-a517-6b6a984a8a76	Duration: 25.12 ms	Billed Duration: 179 ms	Memory Size: 512 MB	Max Memory Used: 37 MB	Init Duration: 153.67 ms	
+BunCompileSpike-Compiled-AotTrim #5 REPORT RequestId: 6e7dbc26-2be1-4214-a8e6-5fa60afd77ed	Duration: 14.86 ms	Billed Duration: 169 ms	Memory Size: 512 MB	Max Memory Used: 37 MB	Init Duration: 153.74 ms	
+BunCompileSpike-Compiled-AotTrim #6 REPORT RequestId: bb5c46cf-f4ae-4cb2-835d-3a838f3708b3	Duration: 25.29 ms	Billed Duration: 177 ms	Memory Size: 512 MB	Max Memory Used: 37 MB	Init Duration: 151.53 ms	
+BunCompileSpike-Compiled-AotTrim #7 REPORT RequestId: 288cdbfc-ad5c-4c23-9ff2-59f7dd6f5637	Duration: 24.53 ms	Billed Duration: 174 ms	Memory Size: 512 MB	Max Memory Used: 37 MB	Init Duration: 148.63 ms	
