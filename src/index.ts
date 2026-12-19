@@ -38,6 +38,17 @@ export interface BunFunctionBaseProps extends Omit<
    * @default "handler"
    */
   readonly exportName?: string;
+
+  /**
+   * Extra arguments appended to the `bun build` command used for `.ts` entrypoints.
+   * Ignored for `.js` entrypoints.
+   *
+   * Bun 1.5 builds in production mode by default, so `process.env.NODE_ENV` is inlined
+   * as `"production"`. Pass `["--development"]` to restore the previous behavior.
+   *
+   * @default - no extra arguments
+   */
+  readonly buildArgs?: Array<string>;
 }
 
 export interface BunRuntimeProps {
@@ -180,7 +191,11 @@ function baseFunctionProps(props: {
         retention: RetentionDays.TWO_WEEKS,
       }),
     ...props.props,
-    code: resolveCode({ entrypoint: props.props.entrypoint, derivedBasename }),
+    code: resolveCode({
+      entrypoint: props.props.entrypoint,
+      derivedBasename,
+      buildArgs: props.props.buildArgs,
+    }),
     handler: `${derivedBasename}.${props.props.exportName ?? "handler"}`,
     runtime: customRuntime,
     architecture: Architecture.ARM_64,
@@ -233,7 +248,11 @@ function deriveBasename(props: { entrypoint: string }): string {
   return base.substring(0, dotIndex);
 }
 
-function resolveCode(props: { entrypoint: string; derivedBasename: string }): Code {
+function resolveCode(props: {
+  entrypoint: string;
+  derivedBasename: string;
+  buildArgs?: Array<string>;
+}): Code {
   if (props.entrypoint.endsWith(".ts")) {
     const outputDir = `${dirname(props.entrypoint)}/.bun-build/${props.derivedBasename}`;
     return Code.fromCustomCommand(outputDir, [
@@ -245,7 +264,7 @@ function resolveCode(props: { entrypoint: string; derivedBasename: string }): Co
       "--target",
       "bun",
       "--minify",
-      "--development",
+      ...(props.buildArgs ?? []),
     ]);
   }
   return Code.fromAsset(dirname(props.entrypoint));

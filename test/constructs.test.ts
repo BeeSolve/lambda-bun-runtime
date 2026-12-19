@@ -1,5 +1,5 @@
 import { describe, expect, test, beforeAll, afterAll } from "bun:test";
-import { existsSync, writeFileSync, unlinkSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync, unlinkSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { resolve } from "node:path";
 
@@ -255,5 +255,29 @@ describe("BunFunction on a customer-managed runtime", () => {
   test("without an override it needs a published runtime for the region", () => {
     const stack = new Stack(new App(), "CmrNone", { env: { region: "eu-central-1" } });
     expect(() => new BunFunction(stack, "Fn", { entrypoint })).toThrow("No published Bun layer");
+  });
+});
+
+describe("buildArgs", () => {
+  function buildOutput(buildArgs?: Array<string>): string {
+    const app = new App();
+    const stack = new Stack(app, "TestStack");
+    const bunLayer = new BunLambdaLayer(stack, "Layer", { layerVersionArn: testLayerArn });
+    new BunFunctionWithLayer(stack, "Fn", {
+      bunLayer,
+      entrypoint: `${__dirname}/fixtures/env.ts`,
+      buildArgs,
+    });
+    return readFileSync(`${__dirname}/fixtures/.bun-build/env/env.js`, "utf8");
+  }
+
+  test("builds in production mode by default (Bun 1.5)", () => {
+    expect(buildOutput()).toContain('"production"');
+  });
+
+  test("buildArgs are appended to bun build", () => {
+    const out = buildOutput(["--development"]);
+    expect(out).not.toContain('"production"');
+    expect(out).toContain('"development"');
   });
 });
