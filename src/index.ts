@@ -245,6 +245,7 @@ function resolveCode(props: { entrypoint: string; derivedBasename: string }): Co
       "--target",
       "bun",
       "--minify",
+      "--development",
     ]);
   }
   return Code.fromAsset(dirname(props.entrypoint));
