@@ -1,0 +1,1 @@
+{ "name": "spike", "private": true, "dependencies": { "zod": "4.1.5", "@opentelemetry/instrumentation": "0.57.2", "@opentelemetry/instrumentation-http": "0.57.2", "import-in-the-middle": "1.12.0" } }
