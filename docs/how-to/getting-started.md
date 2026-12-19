@@ -54,6 +54,10 @@ export class ApiStack extends Stack {
 The handler export defaults to `handler`. Override it with `exportName` if your
 file exports a differently-named function.
 
+`.ts` entrypoints are built with `bun build`, which has defaulted to production mode since Bun 1.5.
+That inlines `process.env.NODE_ENV` as `"production"`. To change this, pass extra `bun build`
+arguments with `buildArgs`, for example `buildArgs: ["--development"]`.
+
 ### 3. Optional: choose the runtime alias
 
 By default the function uses the alias `<major>.<minor>` for the Bun version of this package

@@ -45,7 +45,9 @@ new BunFunction(this, "ApiHandler", {
 
 Where the customer-managed runtime is not an option, `BunFunctionWithLayer` runs Bun from a layer (`BunLambdaLayer`) on `provided.al2023`. See [Use a layer instead of the runtime](./docs/how-to/custom-layer.md).
 
-`BunFunction` accepts `.ts` and `.js` entrypoints. TypeScript files are built with Bun automatically during CDK synth. TypeScript files are built with `--development`, so `process.env.NODE_ENV` is not forced to `"production"` (Bun 1.5 builds default to production mode). JavaScript files are used as-is.
+`BunFunction` accepts `.ts` and `.js` entrypoints. TypeScript files are built with Bun automatically during CDK synth. JavaScript files are used as-is.
+
+Since Bun 1.5, `bun build` runs in production mode by default, so `process.env.NODE_ENV` is inlined as `"production"` in built TypeScript entrypoints. To change this, pass extra `bun build` arguments with `buildArgs`, for example `buildArgs: ["--development"]`.
 
 By default, the Lambda handler string is derived as `<filename>.handler`. Override with the `exportName` prop.
 
