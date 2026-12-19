@@ -115,10 +115,17 @@ jobs:
           aws-region: eu-central-1
 
       - name: Publish layer in eu-central-1
+        env:
+          LAYER_BUCKET_PREFIX: ${{ vars.LAYER_BUCKET_PREFIX }}
         run: |
+          if [ -z "$LAYER_BUCKET_PREFIX" ]; then
+            echo "Repository variable LAYER_BUCKET_PREFIX is not set. See docs/aws-oidc-setup-publish.md." >&2
+            exit 1
+          fi
           mkdir -p results
           bun command/publishLayer.ts \
             --region eu-central-1 \
+            --bucket "${LAYER_BUCKET_PREFIX}-eu-central-1" \
             --zip lib/bun-lambda-layer-${{ needs.prepare.outputs.bun-version }}.zip \
             --bun-version ${{ needs.prepare.outputs.bun-version }} \
             --package-version ${{ needs.prepare.outputs.package-version }} \
@@ -194,10 +201,17 @@ jobs:
           aws-region: ${{ matrix.region }}
 
       - name: Publish layer in ${{ matrix.region }}
+        env:
+          LAYER_BUCKET_PREFIX: ${{ vars.LAYER_BUCKET_PREFIX }}
         run: |
+          if [ -z "$LAYER_BUCKET_PREFIX" ]; then
+            echo "Repository variable LAYER_BUCKET_PREFIX is not set. See docs/aws-oidc-setup-publish.md." >&2
+            exit 1
+          fi
           mkdir -p results
           bun command/publishLayer.ts \
             --region ${{ matrix.region }} \
+            --bucket "${LAYER_BUCKET_PREFIX}-${{ matrix.region }}" \
             --zip lib/bun-lambda-layer-${{ needs.prepare.outputs.bun-version }}.zip \
             --bun-version ${{ needs.prepare.outputs.bun-version }} \
             --package-version ${{ needs.prepare.outputs.package-version }} \

@@ -5,10 +5,16 @@
  *
  * Usage:
  *   bun command/publishLayer.ts --region <region> --zip <path> --bun-version <x.y.z> \
- *     --package-version <version> --git-sha <sha> --out <result.json>
+ *     --package-version <version> --git-sha <sha> --out <result.json> [--bucket <name>]
  *
  * Needs AWS credentials with lambda:PublishLayerVersion, lambda:ListLayerVersions and
  * lambda:AddLayerVersionPermission on the BunRuntime layer in the region.
+ *
+ * A zip above 50 MiB cannot be uploaded directly. It is then put into --bucket (a private bucket in
+ * the publishing account and in the same region as the layer) under bun-layer/<package version>/<sha256>.zip
+ * and published from there. This needs s3:PutObject and s3:GetObject on that prefix (Lambda reads the
+ * object with the caller's credentials). s3:ListBucket is not needed. Objects are not deleted; use a
+ * bucket lifecycle rule to expire them.
  */
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -20,6 +26,7 @@ import {
   PublishLayerVersionCommand,
   ResourceConflictException,
 } from "@aws-sdk/client-lambda";
+import { PutObjectCommand, S3Client } from "@aws-sdk/client-s3";
 
 export const layerName = "BunRuntime";
 
@@ -33,6 +40,9 @@ export interface PublishLayerProps {
   readonly packageVersion: string;
   readonly gitSha: string;
   readonly client?: Pick<LambdaClient, "send">;
+  /** Bucket used when the zip is above the direct upload limit. */
+  readonly bucket?: string;
+  readonly s3Client?: Pick<S3Client, "send">;
 }
 
 export interface PublishLayerResult {
@@ -58,12 +68,6 @@ export function descriptionMatchesPackage(props: {
 }
 
 export async function publishLayer(props: PublishLayerProps): Promise<PublishLayerResult> {
-  if (props.zip.byteLength > maxDirectUploadBytes) {
-    throw new Error(
-      `Layer zip is ${props.zip.byteLength} bytes, above the ${maxDirectUploadBytes} byte direct upload limit. Upload it through S3 instead.`,
-    );
-  }
-
   const client = props.client ?? new LambdaClient({ region: props.region });
 
   const existingArn = await findVersionArn({ client, packageVersion: props.packageVersion });
@@ -75,6 +79,9 @@ export async function publishLayer(props: PublishLayerProps): Promise<PublishLay
       bunVersion: props.bunVersion,
       packageVersion: props.packageVersion,
       gitSha: props.gitSha,
+      region: props.region,
+      bucket: props.bucket,
+      s3Client: props.s3Client,
     }));
 
   await makePublic({ client, layerVersionArn });
@@ -113,8 +120,33 @@ async function publishNewVersion(props: {
   readonly bunVersion: string;
   readonly packageVersion: string;
   readonly gitSha: string;
+  readonly region: string;
+  readonly bucket: string | undefined;
+  readonly s3Client: Pick<S3Client, "send"> | undefined;
 }): Promise<string> {
   const zipSha256 = new Bun.CryptoHasher("sha256").update(props.zip).digest("hex");
+  let content: { ZipFile: Uint8Array } | { S3Bucket: string; S3Key: string };
+  if (props.zip.byteLength <= maxDirectUploadBytes) {
+    content = { ZipFile: props.zip };
+  } else {
+    if (props.bucket == null || props.bucket === "") {
+      throw new Error(
+        `Layer zip is ${props.zip.byteLength} bytes, above the ${maxDirectUploadBytes} byte direct upload limit. Pass --bucket <name> to upload it through S3.`,
+      );
+    }
+    // Content addressed, so a rerun overwrites the same object with the same bytes.
+    const key = `bun-layer/${props.packageVersion}/${zipSha256}.zip`;
+    const s3Client = props.s3Client ?? new S3Client({ region: props.region });
+    await s3Client.send(
+      new PutObjectCommand({
+        Bucket: props.bucket,
+        Key: key,
+        Body: props.zip,
+        ContentType: "application/zip",
+      }),
+    );
+    content = { S3Bucket: props.bucket, S3Key: key };
+  }
   const published = await props.client.send(
     new PublishLayerVersionCommand({
       LayerName: layerName,
@@ -124,7 +156,7 @@ async function publishNewVersion(props: {
         gitSha: props.gitSha,
         zipSha256,
       }),
-      Content: { ZipFile: props.zip },
+      Content: content,
       CompatibleArchitectures: ["arm64"],
       CompatibleRuntimes: ["provided.al2023"],
       LicenseInfo: "MIT",
@@ -184,6 +216,7 @@ if (import.meta.main) {
     bunVersion: required({ args, name: "bun-version" }),
     packageVersion: required({ args, name: "package-version" }),
     gitSha: required({ args, name: "git-sha" }),
+    bucket: args["bucket"],
   });
   writeFileSync(required({ args, name: "out" }), `${JSON.stringify(result, null, 2)}\n`);
   console.log(

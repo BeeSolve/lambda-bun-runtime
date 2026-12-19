@@ -21,6 +21,8 @@ Set these once for the commands below:
 ```bash
 export AWS_PROFILE=customer-managed-runtimes-prod
 ACCOUNT_ID=$(aws sts get-caller-identity --query Account --output text)
+# Globally unique prefix for the layer upload buckets (see Step 3)
+BUCKET_PREFIX=<your-unique-prefix>
 ```
 
 ---
@@ -67,10 +69,42 @@ EOT
 
 ---
 
-## Step 3 - Permissions policy
+## Step 3 - Layer upload buckets
+
+The layer zip is larger than the 50 MiB direct upload limit of `PublishLayerVersion`, so the release
+uploads it to S3 first. Create one private bucket per region, in the publishing (artifacts) account and in
+the same region as the layer, named `<prefix>-<region>`. Objects live under `bun-layer/` and expire after
+7 days.
+
+```bash
+for REGION in eu-north-1 eu-central-1 eu-west-1 us-east-1 us-west-2; do
+  BUCKET="${BUCKET_PREFIX}-${REGION}"
+  if [ "$REGION" = "us-east-1" ]; then
+    aws s3api create-bucket --bucket "$BUCKET" --region "$REGION"
+  else
+    aws s3api create-bucket --bucket "$BUCKET" --region "$REGION" \
+      --create-bucket-configuration "LocationConstraint=$REGION"
+  fi
+  aws s3api put-public-access-block --bucket "$BUCKET" --region "$REGION" \
+    --public-access-block-configuration BlockPublicAcls=true,IgnorePublicAcls=true,BlockPublicPolicy=true,RestrictPublicBuckets=true
+  aws s3api put-bucket-lifecycle-configuration --bucket "$BUCKET" --region "$REGION" \
+    --lifecycle-configuration '{"Rules":[{"ID":"expire-layer-uploads","Status":"Enabled","Filter":{"Prefix":"bun-layer/"},"Expiration":{"Days":7},"AbortIncompleteMultipartUpload":{"DaysAfterInitiation":1}}]}'
+done
+
+gh variable set LAYER_BUCKET_PREFIX --repo BeeSolve/lambda-bun-runtime --body "$BUCKET_PREFIX"
+```
+
+The release workflow reads `vars.LAYER_BUCKET_PREFIX` and fails if it is empty. Lambda copies the zip when
+it publishes the version, so expiring the objects does not affect published layer versions.
+
+---
+
+## Step 4 - Permissions policy
 
 The workflow calls `PublishLayerVersion`, `ListLayerVersions` (to make reruns idempotent) and
-`AddLayerVersionPermission` (to share the layer with all accounts). For the runtime it creates the ECR
+`AddLayerVersionPermission` (to share the layer with all accounts). It puts the layer zip into the upload
+bucket of the region (`s3:PutObject`), and Lambda reads it with the same credentials (`s3:GetObject`).
+`s3:ListBucket` is not required. For the runtime it creates the ECR
 repository and pushes the image, creates the runtime, its versions and aliases, and puts a resource policy
 on the runtime ARN.
 
@@ -100,6 +134,12 @@ cat > publish-policy.json <<EOT
           "aws:RequestedRegion": ["eu-north-1", "eu-central-1", "eu-west-1", "us-east-1", "us-west-2"]
         }
       }
+    },
+    {
+      "Sid": "UploadBunLayerZip",
+      "Effect": "Allow",
+      "Action": ["s3:PutObject", "s3:GetObject"],
+      "Resource": "arn:aws:s3:::${BUCKET_PREFIX}-*/bun-layer/*"
     },
     {
       "Sid": "EcrLogin",
@@ -163,7 +203,7 @@ EOT
 
 ---
 
-## Step 4 - Create the role
+## Step 5 - Create the role
 
 ```bash
 aws iam create-role \
@@ -180,7 +220,7 @@ ROLE_ARN=$(aws iam get-role --role-name GhActionsBunPublish --query Role.Arn --o
 
 ---
 
-## Step 5 - Store the role ARN in GitHub
+## Step 6 - Store the role ARN in GitHub
 
 ```bash
 gh secret set AWS_PUBLISH_ROLE_ARN --repo BeeSolve/lambda-bun-runtime --body "$ROLE_ARN"
@@ -191,7 +231,7 @@ The release workflow reads `secrets.AWS_PUBLISH_ROLE_ARN`. The integration role 
 
 ---
 
-## Step 6 - Let the integration account use the published layer
+## Step 7 - Let the integration account use the published layer
 
 The integration test deploys a function that uses the published layer from the artifacts account.
 The CloudFormation execution role in the integration account needs `lambda:GetLayerVersion` on it. Add this
@@ -202,7 +242,8 @@ artifacts account ID in place of `<ARTIFACTS_ACCOUNT_ID>`.
 
 ## What the release does with this role
 
-1. Publishes the layer and the runtime version in `eu-central-1`. The runtime gets only the alias
+1. Publishes the layer and the runtime version in `eu-central-1`. If the layer is not yet published for
+   this package version, the zip is uploaded to the regional bucket first. The runtime gets only the alias
    `pkg-<package version>`. The integration test runs against it.
 2. In all five regions, publishes the layer and the runtime version (idempotent), sets the moving aliases
    `<x.y.z>`, `<x.y>`, `<x>` and `latest`, and makes the runtime public.
