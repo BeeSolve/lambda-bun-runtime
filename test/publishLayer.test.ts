@@ -6,6 +6,7 @@ import {
   PublishLayerVersionCommand,
   ResourceConflictException,
 } from "@aws-sdk/client-lambda";
+import { PutObjectCommand } from "@aws-sdk/client-s3";
 
 import { descriptionMatchesPackage, layerDescription, publishLayer } from "../command/publishLayer";
 import { mergeArtifacts } from "../command/writeArtifacts";
@@ -112,11 +113,85 @@ describe("publishLayer", () => {
     expect(result.layerVersionArn).toBe(`${arnBase}:5`);
   });
 
-  test("rejects a zip above the direct upload limit", async () => {
-    const { client } = fakeClient();
-    await expect(
-      publishLayer({ ...baseProps, zip: new Uint8Array(50 * 1024 * 1024 + 1), client }),
-    ).rejects.toThrow("direct upload limit");
+  describe("zip above the direct upload limit", () => {
+    const largeZip = new Uint8Array(50 * 1024 * 1024 + 1);
+    const sha256 = new Bun.CryptoHasher("sha256").update(largeZip).digest("hex");
+
+    function fakeS3() {
+      const sent: Array<unknown> = [];
+      return {
+        s3Client: { send: async (command: unknown) => (sent.push(command), {}) } as never,
+        sent,
+      };
+    }
+
+    test("rejects a new version without a bucket", async () => {
+      const { client, sent } = fakeClient();
+      const { s3Client, sent: s3Sent } = fakeS3();
+      await expect(publishLayer({ ...baseProps, zip: largeZip, client, s3Client })).rejects.toThrow(
+        "--bucket",
+      );
+      expect(sent.some((command) => command instanceof PublishLayerVersionCommand)).toBe(false);
+      expect(s3Sent).toHaveLength(0);
+    });
+
+    test("reuses an existing version without upload", async () => {
+      const { client, sent } = fakeClient({
+        existing: [
+          {
+            Description: "Bun v1.4.4 | package v4.10404.0 | git abc | sha256 def",
+            LayerVersionArn: `${arnBase}:3`,
+          },
+        ],
+      });
+      const { s3Client, sent: s3Sent } = fakeS3();
+      const result = await publishLayer({ ...baseProps, zip: largeZip, client, s3Client });
+
+      expect(result.reused).toBe(true);
+      expect(sent.some((command) => command instanceof PublishLayerVersionCommand)).toBe(false);
+      expect(s3Sent).toHaveLength(0);
+    });
+
+    test("uploads to the bucket and publishes from S3", async () => {
+      const { client, sent } = fakeClient();
+      const { s3Client, sent: s3Sent } = fakeS3();
+      const result = await publishLayer({
+        ...baseProps,
+        zip: largeZip,
+        bucket: "layers-eu-central-1",
+        client,
+        s3Client,
+      });
+
+      expect(result.reused).toBe(false);
+      expect(s3Sent).toHaveLength(1);
+      expect(s3Sent[0]).toBeInstanceOf(PutObjectCommand);
+      expect((s3Sent[0] as PutObjectCommand).input).toMatchObject({
+        Bucket: "layers-eu-central-1",
+        Key: `bun-layer/4.10404.0/${sha256}.zip`,
+        Body: largeZip,
+      });
+      const publish = sent.find((command) => command instanceof PublishLayerVersionCommand);
+      const content = (publish as PublishLayerVersionCommand).input.Content;
+      expect(content).toEqual({
+        S3Bucket: "layers-eu-central-1",
+        S3Key: `bun-layer/4.10404.0/${sha256}.zip`,
+      });
+      expect(content).not.toHaveProperty("ZipFile");
+    });
+  });
+
+  test("a small zip is uploaded directly even when a bucket is given", async () => {
+    const { client, sent } = fakeClient();
+    const s3Sent: Array<unknown> = [];
+    const s3Client = { send: async (command: unknown) => (s3Sent.push(command), {}) } as never;
+    await publishLayer({ ...baseProps, bucket: "layers-eu-central-1", client, s3Client });
+
+    const publish = sent.find((command) => command instanceof PublishLayerVersionCommand);
+    expect((publish as PublishLayerVersionCommand).input.Content).toEqual({
+      ZipFile: baseProps.zip,
+    });
+    expect(s3Sent).toHaveLength(0);
   });
 });
 
