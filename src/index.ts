@@ -16,7 +16,7 @@ import type { Construct } from "constructs";
 
 import { publishedArtifacts, resolveRegionArtifacts } from "./artifacts";
 
-const bunVersion = "1.4.5";
+const bunVersion = "1.5.0";
 
 const customRuntime = new Runtime("custom", RuntimeFamily.OTHER);
 

@@ -5,7 +5,7 @@ A custom [Bun](https://bun.sh) runtime for AWS Lambda with CDK constructs for ea
 > [!NOTE]
 > **v4 runs on a Lambda customer-managed runtime and no longer ships the layer zip in the npm package.** `BunFunction` uses a Bun runtime that BeeSolve publishes for each release in `eu-north-1`, `eu-central-1`, `eu-west-1`, `us-east-1` and `us-west-2`. It needs `aws-cdk-lib` 2.278.0 or newer. For other regions, [publish your own runtime](docs/how-to/custom-runtime.md) or [use a layer](docs/how-to/custom-layer.md) with `BunFunctionWithLayer`. v3 is the last version that works in every region without extra steps. v3 was ESM-only and no longer a jsii package, see [ADR: Drop jsii](docs/adr-drop-jsii.md). The reasoning for v4 is in [ADR: Public artifacts](docs/adr-public-artifacts.md).
 
-Current bun version: [1.4.5](https://bun.sh/blog/bun-v1.4.5)
+Current bun version: [1.5.0](https://bun.sh/blog/bun-v1.5.0)
 
 ## Installation
 
