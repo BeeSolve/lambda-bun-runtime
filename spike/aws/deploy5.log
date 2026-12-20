@@ -1,0 +1,130 @@
+
+✨  Synthesis time: 2.05s
+
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-deploy-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+BunCompileSpike-Kit: start: Building CompiledStream/Code
+BunCompileSpike-Kit: success: Built CompiledStream/Code
+BunCompileSpike-Kit: start: Building CompiledBuffered/Code
+BunCompileSpike-Kit: success: Built CompiledBuffered/Code
+BunCompileSpike-Kit: start: Building LayerStream/Code
+BunCompileSpike-Kit: success: Built LayerStream/Code
+BunCompileSpike-Kit: start: Publishing CompiledStream/Code (488952773846-eu-central-1-7cd2e0c3)
+BunCompileSpike-Kit: start: Building BunCompileSpike-Kit Template
+BunCompileSpike-Kit: success: Built BunCompileSpike-Kit Template
+BunCompileSpike-Kit: start: Publishing BunCompileSpike-Kit Template (488952773846-eu-central-1-d159dc1e)
+BunCompileSpike-Kit: start: Publishing CompiledBuffered/Code (488952773846-eu-central-1-d4374869)
+BunCompileSpike-Kit: start: Publishing LayerStream/Code (488952773846-eu-central-1-d450dff1)
+BunCompileSpike-Kit: success: Published BunCompileSpike-Kit Template (488952773846-eu-central-1-d159dc1e)
+BunCompileSpike-Kit: success: Published LayerStream/Code (488952773846-eu-central-1-d450dff1)
+BunCompileSpike-Kit: success: Published CompiledBuffered/Code (488952773846-eu-central-1-d4374869)
+BunCompileSpike-Kit: success: Published CompiledStream/Code (488952773846-eu-central-1-7cd2e0c3)
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-deploy-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+BunCompileSpike-Kit: creating CloudFormation changeset...
+BunCompileSpike-Kit: deploying... [1/1]
+BunCompileSpike-Kit |  0/27 | 11:54:19 PM | REVIEW_IN_PROGRESS      | AWS::CloudFormation::Stack | BunCompileSpike-Kit User Initiated
+BunCompileSpike-Kit |  0/27 | 11:54:28 PM | CREATE_IN_PROGRESS      | AWS::CloudFormation::Stack | BunCompileSpike-Kit User Initiated
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | CompiledStreamLogs (CompiledStreamLogs5A055B8F) 
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | LayerStream/ServiceRole (LayerStreamServiceRole59F1DB69) 
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | LayerStreamLogs (LayerStreamLogs288D7B23) 
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | CompiledBuffered/ServiceRole (CompiledBufferedServiceRole49CF333C) 
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | CompiledBufferedLogs (CompiledBufferedLogs49F183B8) 
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata) 
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | LayerBuffered/ServiceRole (LayerBufferedServiceRole1ACCDA27) 
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | LayerBufferedLogs (LayerBufferedLogsB9384AEA) 
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::Lambda::LayerVersion  | Layer/Layer (LayerA7B50CFA) 
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | CompiledStream/ServiceRole (CompiledStreamServiceRoleE03D0ED1) 
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | CompiledBufferedLogs (CompiledBufferedLogs49F183B8) Resource creation Initiated
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | LayerBufferedLogs (LayerBufferedLogsB9384AEA) Resource creation Initiated
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | LayerStreamLogs (LayerStreamLogs288D7B23) Resource creation Initiated
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | CompiledStreamLogs (CompiledStreamLogs5A055B8F) Resource creation Initiated
+BunCompileSpike-Kit |  0/27 | 11:54:31 PM | CREATE_IN_PROGRESS      | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata) Resource creation Initiated
+BunCompileSpike-Kit |  1/27 | 11:54:32 PM | CREATE_COMPLETE         | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata) 
+BunCompileSpike-Kit |  1/27 | 11:54:32 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | LayerStream/ServiceRole (LayerStreamServiceRole59F1DB69) Resource creation Initiated
+BunCompileSpike-Kit |  1/27 | 11:54:32 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | LayerBuffered/ServiceRole (LayerBufferedServiceRole1ACCDA27) Resource creation Initiated
+BunCompileSpike-Kit |  1/27 | 11:54:32 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | CompiledStream/ServiceRole (CompiledStreamServiceRoleE03D0ED1) Resource creation Initiated
+BunCompileSpike-Kit |  1/27 | 11:54:32 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | CompiledBuffered/ServiceRole (CompiledBufferedServiceRole49CF333C) Resource creation Initiated
+BunCompileSpike-Kit |  1/27 | 11:54:40 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | LayerBufferedLogs (LayerBufferedLogsB9384AEA) Eventual consistency check initiated
+BunCompileSpike-Kit |  1/27 | 11:54:40 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | LayerStreamLogs (LayerStreamLogs288D7B23) Eventual consistency check initiated
+BunCompileSpike-Kit |  1/27 | 11:54:40 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | CompiledBufferedLogs (CompiledBufferedLogs49F183B8) Eventual consistency check initiated
+BunCompileSpike-Kit |  1/27 | 11:54:40 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | CompiledStreamLogs (CompiledStreamLogs5A055B8F) Eventual consistency check initiated
+BunCompileSpike-Kit |  2/27 | 11:54:40 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | CompiledBufferedLogs (CompiledBufferedLogs49F183B8) 
+BunCompileSpike-Kit |  3/27 | 11:54:40 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | LayerBufferedLogs (LayerBufferedLogsB9384AEA) 
+BunCompileSpike-Kit |  4/27 | 11:54:40 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | LayerStreamLogs (LayerStreamLogs288D7B23) 
+BunCompileSpike-Kit |  5/27 | 11:54:40 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | CompiledStreamLogs (CompiledStreamLogs5A055B8F) 
+BunCompileSpike-Kit |  5/27 | 11:54:45 PM | CREATE_IN_PROGRESS      | AWS::Lambda::LayerVersion  | Layer/Layer (LayerA7B50CFA) Resource creation Initiated
+BunCompileSpike-Kit |  6/27 | 11:54:45 PM | CREATE_COMPLETE         | AWS::Lambda::LayerVersion  | Layer/Layer (LayerA7B50CFA) 
+BunCompileSpike-Kit |  7/27 | 11:54:48 PM | CREATE_COMPLETE         | AWS::IAM::Role             | LayerBuffered/ServiceRole (LayerBufferedServiceRole1ACCDA27) 
+BunCompileSpike-Kit |  8/27 | 11:54:48 PM | CREATE_COMPLETE         | AWS::IAM::Role             | LayerStream/ServiceRole (LayerStreamServiceRole59F1DB69) 
+BunCompileSpike-Kit |  9/27 | 11:54:48 PM | CREATE_COMPLETE         | AWS::IAM::Role             | CompiledStream/ServiceRole (CompiledStreamServiceRoleE03D0ED1) 
+BunCompileSpike-Kit | 10/27 | 11:54:48 PM | CREATE_COMPLETE         | AWS::IAM::Role             | CompiledBuffered/ServiceRole (CompiledBufferedServiceRole49CF333C) 
+BunCompileSpike-Kit | 10/27 | 11:54:49 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | LayerBuffered (LayerBuffered7D497975) 
+BunCompileSpike-Kit | 10/27 | 11:54:49 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | LayerStream (LayerStreamC2EB3040) 
+BunCompileSpike-Kit | 10/27 | 11:54:49 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | CompiledStream (CompiledStream802C6EE5) 
+BunCompileSpike-Kit | 10/27 | 11:54:49 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | CompiledBuffered (CompiledBuffered269FC467) 
+BunCompileSpike-Kit | 10/27 | 11:54:50 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | LayerStream (LayerStreamC2EB3040) Resource creation Initiated
+BunCompileSpike-Kit | 10/27 | 11:54:50 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | CompiledStream (CompiledStream802C6EE5) Resource creation Initiated
+BunCompileSpike-Kit | 10/27 | 11:54:50 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | CompiledBuffered (CompiledBuffered269FC467) Resource creation Initiated
+BunCompileSpike-Kit | 10/27 | 11:54:52 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | LayerBuffered (LayerBuffered7D497975) Resource creation Initiated
+BunCompileSpike-Kit | 11/27 | 11:54:58 PM | CREATE_COMPLETE         | AWS::Lambda::Function      | LayerStream (LayerStreamC2EB3040) 
+BunCompileSpike-Kit | 11/27 | 11:54:59 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Url           | LayerStream/FunctionUrl (LayerStreamFunctionUrl7867E801) 
+BunCompileSpike-Kit | 11/27 | 11:54:59 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | LayerStream/invoke-function (LayerStreaminvokefunction085D7296) 
+BunCompileSpike-Kit | 11/27 | 11:54:59 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | LayerStream/invoke-function-url (LayerStreaminvokefunctionurl0BCA1139) 
+BunCompileSpike-Kit | 11/27 | 11:54:59 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | CompiledStream (CompiledStream802C6EE5) Eventual consistency check initiated
+BunCompileSpike-Kit | 11/27 | 11:54:59 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | LayerStream/invoke-function-url (LayerStreaminvokefunctionurl0BCA1139) Resource creation Initiated
+BunCompileSpike-Kit | 11/27 | 11:54:59 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | CompiledBuffered (CompiledBuffered269FC467) Eventual consistency check initiated
+BunCompileSpike-Kit | 11/27 | 11:54:59 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Url           | LayerStream/FunctionUrl (LayerStreamFunctionUrl7867E801) Resource creation Initiated
+BunCompileSpike-Kit | 11/27 | 11:54:59 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | LayerStream/invoke-function (LayerStreaminvokefunction085D7296) Resource creation Initiated
+BunCompileSpike-Kit | 12/27 | 11:54:59 PM | CREATE_COMPLETE         | AWS::Lambda::Function      | CompiledStream (CompiledStream802C6EE5) 
+BunCompileSpike-Kit | 12/27 | 11:54:59 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | CompiledStream/invoke-function (CompiledStreaminvokefunction3B0F94B9) 
+BunCompileSpike-Kit | 12/27 | 11:54:59 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Url           | CompiledStream/FunctionUrl (CompiledStreamFunctionUrl4FE9B370) 
+BunCompileSpike-Kit | 13/27 | 11:54:59 PM | CREATE_COMPLETE         | AWS::Lambda::Function      | LayerBuffered (LayerBuffered7D497975) 
+BunCompileSpike-Kit | 13/27 | 11:54:59 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | CompiledStream/invoke-function-url (CompiledStreaminvokefunctionurl4DBA3A0E) 
+BunCompileSpike-Kit | 14/27 | 11:55:00 PM | CREATE_COMPLETE         | AWS::Lambda::Permission    | LayerStream/invoke-function-url (LayerStreaminvokefunctionurl0BCA1139) 
+BunCompileSpike-Kit | 14/27 | 11:55:00 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | CompiledBuffered/invoke-function (CompiledBufferedinvokefunction5065810A) 
+BunCompileSpike-Kit | 14/27 | 11:55:00 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | CompiledBuffered/invoke-function-url (CompiledBufferedinvokefunctionurl8D0FA283) 
+BunCompileSpike-Kit | 14/27 | 11:55:00 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Url           | CompiledBuffered/FunctionUrl (CompiledBufferedFunctionUrl3433B14B) 
+BunCompileSpike-Kit | 15/27 | 11:55:00 PM | CREATE_COMPLETE         | AWS::Lambda::Permission    | LayerStream/invoke-function (LayerStreaminvokefunction085D7296) 
+BunCompileSpike-Kit | 16/27 | 11:55:00 PM | CREATE_COMPLETE         | AWS::Lambda::Function      | CompiledBuffered (CompiledBuffered269FC467) 
+BunCompileSpike-Kit | 17/27 | 11:55:00 PM | CREATE_COMPLETE         | AWS::Lambda::Url           | LayerStream/FunctionUrl (LayerStreamFunctionUrl7867E801) 
+BunCompileSpike-Kit | 17/27 | 11:55:00 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | LayerBuffered/invoke-function (LayerBufferedinvokefunction0576C73A) 
+BunCompileSpike-Kit | 17/27 | 11:55:00 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Url           | LayerBuffered/FunctionUrl (LayerBufferedFunctionUrl3462263A) 
+BunCompileSpike-Kit | 17/27 | 11:55:00 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | LayerBuffered/invoke-function-url (LayerBufferedinvokefunctionurlD3DD1DBF) 
+BunCompileSpike-Kit | 17/27 | 11:55:00 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | CompiledStream/invoke-function (CompiledStreaminvokefunction3B0F94B9) Resource creation Initiated
+BunCompileSpike-Kit | 17/27 | 11:55:00 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | CompiledStream/invoke-function-url (CompiledStreaminvokefunctionurl4DBA3A0E) Resource creation Initiated
+BunCompileSpike-Kit | 17/27 | 11:55:00 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Url           | CompiledStream/FunctionUrl (CompiledStreamFunctionUrl4FE9B370) Resource creation Initiated
+BunCompileSpike-Kit | 17/27 | 11:55:00 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | CompiledBuffered/invoke-function (CompiledBufferedinvokefunction5065810A) Resource creation Initiated
+BunCompileSpike-Kit | 17/27 | 11:55:01 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | CompiledBuffered/invoke-function-url (CompiledBufferedinvokefunctionurl8D0FA283) Resource creation Initiated
+BunCompileSpike-Kit | 17/27 | 11:55:01 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Url           | CompiledBuffered/FunctionUrl (CompiledBufferedFunctionUrl3433B14B) Resource creation Initiated
+BunCompileSpike-Kit | 18/27 | 11:55:01 PM | CREATE_COMPLETE         | AWS::Lambda::Permission    | CompiledStream/invoke-function (CompiledStreaminvokefunction3B0F94B9) 
+BunCompileSpike-Kit | 19/27 | 11:55:01 PM | CREATE_COMPLETE         | AWS::Lambda::Permission    | CompiledStream/invoke-function-url (CompiledStreaminvokefunctionurl4DBA3A0E) 
+BunCompileSpike-Kit | 19/27 | 11:55:01 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Url           | LayerBuffered/FunctionUrl (LayerBufferedFunctionUrl3462263A) Resource creation Initiated
+BunCompileSpike-Kit | 20/27 | 11:55:01 PM | CREATE_COMPLETE         | AWS::Lambda::Permission    | CompiledBuffered/invoke-function (CompiledBufferedinvokefunction5065810A) 
+BunCompileSpike-Kit | 20/27 | 11:55:01 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | LayerBuffered/invoke-function (LayerBufferedinvokefunction0576C73A) Resource creation Initiated
+BunCompileSpike-Kit | 21/27 | 11:55:01 PM | CREATE_COMPLETE         | AWS::Lambda::Url           | CompiledStream/FunctionUrl (CompiledStreamFunctionUrl4FE9B370) 
+BunCompileSpike-Kit | 21/27 | 11:55:01 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | LayerBuffered/invoke-function-url (LayerBufferedinvokefunctionurlD3DD1DBF) Resource creation Initiated
+BunCompileSpike-Kit | 22/27 | 11:55:01 PM | CREATE_COMPLETE         | AWS::Lambda::Permission    | CompiledBuffered/invoke-function-url (CompiledBufferedinvokefunctionurl8D0FA283) 
+BunCompileSpike-Kit | 23/27 | 11:55:01 PM | CREATE_COMPLETE         | AWS::Lambda::Url           | CompiledBuffered/FunctionUrl (CompiledBufferedFunctionUrl3433B14B) 
+BunCompileSpike-Kit | 24/27 | 11:55:01 PM | CREATE_COMPLETE         | AWS::Lambda::Permission    | LayerBuffered/invoke-function (LayerBufferedinvokefunction0576C73A) 
+BunCompileSpike-Kit | 25/27 | 11:55:01 PM | CREATE_COMPLETE         | AWS::Lambda::Permission    | LayerBuffered/invoke-function-url (LayerBufferedinvokefunctionurlD3DD1DBF) 
+BunCompileSpike-Kit | 26/27 | 11:55:01 PM | CREATE_COMPLETE         | AWS::Lambda::Url           | LayerBuffered/FunctionUrl (LayerBufferedFunctionUrl3462263A) 
+BunCompileSpike-Kit | 27/27 | 11:55:03 PM | CREATE_COMPLETE         | AWS::CloudFormation::Stack | BunCompileSpike-Kit 
+
+✅  BunCompileSpike-Kit
+
+✨  Deployment time: 40.23s
+
+Outputs:
+BunCompileSpike-Kit.CompiledBufferedUrl = https://o7lptt545snf2buiuklbtsumji0azfpe.lambda-url.eu-central-1.on.aws/
+BunCompileSpike-Kit.CompiledStreamUrl = https://bu4p4mcnwbjka6ehunzbth5b4q0oyfkw.lambda-url.eu-central-1.on.aws/
+BunCompileSpike-Kit.LayerBufferedUrl = https://feglthjjn7xevl35i73cwjoxdq0mexsn.lambda-url.eu-central-1.on.aws/
+BunCompileSpike-Kit.LayerStreamUrl = https://yskntm5wie4ftpqqokwk5agoku0bieae.lambda-url.eu-central-1.on.aws/
+Stack ARN:
+arn:aws:cloudformation:eu-central-1:488952773846:stack/BunCompileSpike-Kit/81c359b0-fc07-11f1-b792-02ffcb4276f5
+
+✨  Total time: 61.72s
+

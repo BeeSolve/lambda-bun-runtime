@@ -1,0 +1,101 @@
+
+✨  Synthesis time: 2.34s
+
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-deploy-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+BunCompileSpike-Compiled: start: Building AotTrim/Code
+BunCompileSpike-Compiled: success: Built AotTrim/Code
+BunCompileSpike-Compiled: start: Building AotPlain/Code
+BunCompileSpike-Compiled: success: Built AotPlain/Code
+BunCompileSpike-Compiled: start: Building BunCompileSpike-Compiled Template
+BunCompileSpike-Compiled: success: Built BunCompileSpike-Compiled Template
+BunCompileSpike-Compiled: start: Publishing AotTrim/Code (488952773846-eu-central-1-f3064c3b)
+BunCompileSpike-Baseline: start: Building AotLayer/Code
+BunCompileSpike-Baseline: success: Built AotLayer/Code
+BunCompileSpike-Baseline: start: Publishing AotLayer/Code (488952773846-eu-central-1-fd4005d4)
+BunCompileSpike-Compiled: start: Publishing AotPlain/Code (488952773846-eu-central-1-89c46aea)
+BunCompileSpike-Baseline: start: Building BunCompileSpike-Baseline Template
+BunCompileSpike-Baseline: success: Built BunCompileSpike-Baseline Template
+BunCompileSpike-Baseline: start: Publishing BunCompileSpike-Baseline Template (488952773846-eu-central-1-ee08c1c3)
+BunCompileSpike-Compiled: start: Publishing BunCompileSpike-Compiled Template (488952773846-eu-central-1-bb71b819)
+BunCompileSpike-Compiled: success: Published BunCompileSpike-Compiled Template (488952773846-eu-central-1-bb71b819)
+BunCompileSpike-Baseline: success: Published BunCompileSpike-Baseline Template (488952773846-eu-central-1-ee08c1c3)
+BunCompileSpike-Baseline: success: Published AotLayer/Code (488952773846-eu-central-1-fd4005d4)
+BunCompileSpike-Baseline
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-deploy-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+BunCompileSpike-Compiled: success: Published AotTrim/Code (488952773846-eu-central-1-f3064c3b)
+BunCompileSpike-Baseline: creating CloudFormation changeset...
+BunCompileSpike-Compiled: success: Published AotPlain/Code (488952773846-eu-central-1-89c46aea)
+BunCompileSpike-Baseline: deploying... [1/2]
+BunCompileSpike-Baseline | 0/5 | 11:50:48 PM | UPDATE_IN_PROGRESS      | AWS::CloudFormation::Stack | BunCompileSpike-Baseline User Initiated
+BunCompileSpike-Baseline | 0/5 | 11:50:50 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | AotLayer/ServiceRole (AotLayerServiceRole5A754609) 
+BunCompileSpike-Baseline | 0/5 | 11:50:50 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | AotLayerLogs (AotLayerLogs2A2D410B) 
+BunCompileSpike-Baseline | 0/5 | 11:50:51 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | AotLayerLogs (AotLayerLogs2A2D410B) Resource creation Initiated
+BunCompileSpike-Baseline | 0/5 | 11:50:51 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | AotLayer/ServiceRole (AotLayerServiceRole5A754609) Resource creation Initiated
+BunCompileSpike-Baseline | 1/5 | 11:51:00 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | AotLayerLogs (AotLayerLogs2A2D410B) 
+BunCompileSpike-Baseline | 2/5 | 11:51:07 PM | CREATE_COMPLETE         | AWS::IAM::Role             | AotLayer/ServiceRole (AotLayerServiceRole5A754609) 
+BunCompileSpike-Baseline | 2/5 | 11:51:08 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | AotLayer (AotLayerB191B91F) 
+BunCompileSpike-Baseline | 2/5 | 11:51:09 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | AotLayer (AotLayerB191B91F) Resource creation Initiated
+BunCompileSpike-Baseline | 3/5 | 11:51:16 PM | CREATE_COMPLETE         | AWS::Lambda::Function      | AotLayer (AotLayerB191B91F) 
+BunCompileSpike-Baseline | 4/5 | 11:51:17 PM | UPDATE_COMPLETE_CLEANUP | AWS::CloudFormation::Stack | BunCompileSpike-Baseline 
+BunCompileSpike-Baseline | 4/5 | 11:51:18 PM | UPDATE_COMPLETE         | AWS::CloudFormation::Stack | BunCompileSpike-Baseline 
+
+✅  BunCompileSpike-Baseline
+
+✨  Deployment time: 34.88s
+
+Outputs:
+BunCompileSpike-Baseline.StreamUrl = https://erl2rwrnstrb3h5gqncyortuni0npfkk.lambda-url.eu-central-1.on.aws/
+Stack ARN:
+arn:aws:cloudformation:eu-central-1:488952773846:stack/BunCompileSpike-Baseline/81a4c010-fc05-11f1-9a7f-0afffa0f0821
+BunCompileSpike-Compiled
+BunCompileSpike-Compiled: creating CloudFormation changeset...
+BunCompileSpike-Compiled: deploying... [2/2]
+BunCompileSpike-Compiled | 0/8 | 11:51:31 PM | UPDATE_IN_PROGRESS      | AWS::CloudFormation::Stack | BunCompileSpike-Compiled User Initiated
+BunCompileSpike-Compiled | 0/8 | 11:51:35 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | AotTrimLogs (AotTrimLogsDC7DD899) 
+BunCompileSpike-Compiled | 0/8 | 11:51:35 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | AotPlainLogs (AotPlainLogsEA2E0263) 
+BunCompileSpike-Compiled | 0/8 | 11:51:35 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | AotPlain/ServiceRole (AotPlainServiceRole81B0BAEA) 
+BunCompileSpike-Compiled | 0/8 | 11:51:35 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | AotTrim/ServiceRole (AotTrimServiceRole70DCDD15) 
+BunCompileSpike-Compiled | 0/8 | 11:51:35 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | AotTrimLogs (AotTrimLogsDC7DD899) Resource creation Initiated
+BunCompileSpike-Compiled | 0/8 | 11:51:35 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | AotPlainLogs (AotPlainLogsEA2E0263) Resource creation Initiated
+BunCompileSpike-Compiled | 0/8 | 11:51:36 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | AotPlain/ServiceRole (AotPlainServiceRole81B0BAEA) Resource creation Initiated
+BunCompileSpike-Compiled | 0/8 | 11:51:36 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | AotTrim/ServiceRole (AotTrimServiceRole70DCDD15) Resource creation Initiated
+BunCompileSpike-Compiled | 1/8 | 11:51:44 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | AotPlainLogs (AotPlainLogsEA2E0263) 
+BunCompileSpike-Compiled | 2/8 | 11:51:44 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | AotTrimLogs (AotTrimLogsDC7DD899) 
+BunCompileSpike-Compiled | 3/8 | 11:51:52 PM | CREATE_COMPLETE         | AWS::IAM::Role             | AotPlain/ServiceRole (AotPlainServiceRole81B0BAEA) 
+BunCompileSpike-Compiled | 4/8 | 11:51:52 PM | CREATE_COMPLETE         | AWS::IAM::Role             | AotTrim/ServiceRole (AotTrimServiceRole70DCDD15) 
+BunCompileSpike-Compiled | 4/8 | 11:51:53 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | AotPlain (AotPlainA399DB57) 
+BunCompileSpike-Compiled | 4/8 | 11:51:53 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | AotTrim (AotTrim9A13909D) 
+BunCompileSpike-Compiled | 4/8 | 11:51:54 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | AotPlain (AotPlainA399DB57) Resource creation Initiated
+BunCompileSpike-Compiled | 4/8 | 11:51:54 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | AotTrim (AotTrim9A13909D) Resource creation Initiated
+BunCompileSpike-Compiled | 5/8 | 11:52:03 PM | CREATE_COMPLETE         | AWS::Lambda::Function      | AotTrim (AotTrim9A13909D) 
+BunCompileSpike-Compiled | 6/8 | 11:52:04 PM | CREATE_COMPLETE         | AWS::Lambda::Function      | AotPlain (AotPlainA399DB57) 
+BunCompileSpike-Compiled | 7/8 | 11:52:05 PM | UPDATE_COMPLETE_CLEANUP | AWS::CloudFormation::Stack | BunCompileSpike-Compiled 
+BunCompileSpike-Compiled | 7/8 | 11:52:06 PM | UPDATE_COMPLETE         | AWS::CloudFormation::Stack | BunCompileSpike-Compiled 
+
+✅  BunCompileSpike-Compiled
+
+✨  Deployment time: 40.29s
+
+Outputs:
+BunCompileSpike-Compiled.StreamFullUrl = https://qm5kxano5vnktovbnz33xdkklq0rzkno.lambda-url.eu-central-1.on.aws/
+BunCompileSpike-Compiled.StreamTrimUrl = https://uauog45zyncpcqa6kflwkurtbq0nfdsf.lambda-url.eu-central-1.on.aws/
+Stack ARN:
+arn:aws:cloudformation:eu-central-1:488952773846:stack/BunCompileSpike-Compiled/9b188ef0-fc05-11f1-93da-0affd7b1f58d
+
+✨  Total time: 101.61s
+

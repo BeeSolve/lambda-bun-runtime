@@ -1,0 +1,38 @@
+
+✨  Synthesis time: 1.67s
+
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-deploy-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+BunCompileSpike-Baseline: start: Building Builder/Code
+BunCompileSpike-Baseline: success: Built Builder/Code
+BunCompileSpike-Baseline: start: Building BunCompileSpike-Baseline Template
+BunCompileSpike-Baseline: success: Built BunCompileSpike-Baseline Template
+BunCompileSpike-Baseline: start: Publishing Builder/Code (488952773846-eu-central-1-210630c1)
+BunCompileSpike-Baseline: start: Publishing BunCompileSpike-Baseline Template (488952773846-eu-central-1-6585e73b)
+BunCompileSpike-Baseline: success: Published Builder/Code (488952773846-eu-central-1-210630c1)
+BunCompileSpike-Baseline: success: Published BunCompileSpike-Baseline Template (488952773846-eu-central-1-6585e73b)
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-deploy-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+BunCompileSpike-Baseline: creating CloudFormation changeset...
+BunCompileSpike-Baseline: deploying... [1/1]
+BunCompileSpike-Baseline | 0/3 | 11:49:48 PM | UPDATE_IN_PROGRESS      | AWS::CloudFormation::Stack | BunCompileSpike-Baseline User Initiated
+BunCompileSpike-Baseline | 0/3 | 11:49:52 PM | UPDATE_IN_PROGRESS      | AWS::Lambda::Function      | Builder (BuilderB630A0FA) 
+BunCompileSpike-Baseline | 1/3 | 11:49:58 PM | UPDATE_COMPLETE         | AWS::Lambda::Function      | Builder (BuilderB630A0FA) 
+BunCompileSpike-Baseline | 2/3 | 11:49:59 PM | UPDATE_COMPLETE_CLEANUP | AWS::CloudFormation::Stack | BunCompileSpike-Baseline 
+BunCompileSpike-Baseline | 2/3 | 11:50:00 PM | UPDATE_COMPLETE         | AWS::CloudFormation::Stack | BunCompileSpike-Baseline 
+
+✅  BunCompileSpike-Baseline
+
+✨  Deployment time: 18.92s
+
+Outputs:
+BunCompileSpike-Baseline.StreamUrl = https://erl2rwrnstrb3h5gqncyortuni0npfkk.lambda-url.eu-central-1.on.aws/
+Stack ARN:
+arn:aws:cloudformation:eu-central-1:488952773846:stack/BunCompileSpike-Baseline/81a4c010-fc05-11f1-9a7f-0afffa0f0821
+
+✨  Total time: 34.34s
+

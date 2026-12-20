@@ -1,0 +1,7 @@
+BunCompileSpike-Baseline-AotLayer #1 REPORT RequestId: 96ff10fa-e1ea-4420-b875-5bd46170df25	Duration: 13.73 ms	Billed Duration: 234 ms	Memory Size: 512 MB	Max Memory Used: 42 MB	Init Duration: 219.84 ms	
+BunCompileSpike-Baseline-AotLayer #2 REPORT RequestId: 8cc21c68-586e-4b11-b21f-42ebfa645597	Duration: 25.33 ms	Billed Duration: 207 ms	Memory Size: 512 MB	Max Memory Used: 40 MB	Init Duration: 181.27 ms	
+BunCompileSpike-Baseline-AotLayer #3 REPORT RequestId: 4cc322c2-f905-47cc-aa21-a70cfc09d9bf	Duration: 15.57 ms	Billed Duration: 202 ms	Memory Size: 512 MB	Max Memory Used: 40 MB	Init Duration: 185.63 ms	
+BunCompileSpike-Baseline-AotLayer #4 REPORT RequestId: 11b0e598-14df-43d9-aeda-b8f93626805b	Duration: 12.26 ms	Billed Duration: 199 ms	Memory Size: 512 MB	Max Memory Used: 40 MB	Init Duration: 186.11 ms	
+BunCompileSpike-Baseline-AotLayer #5 REPORT RequestId: 60c092bd-e6a7-4b3c-bbfa-b33fa8f78d7f	Duration: 18.98 ms	Billed Duration: 204 ms	Memory Size: 512 MB	Max Memory Used: 40 MB	Init Duration: 184.33 ms	
+BunCompileSpike-Baseline-AotLayer #6 REPORT RequestId: 9dbc63ab-5801-4496-8e42-980191724186	Duration: 11.91 ms	Billed Duration: 199 ms	Memory Size: 512 MB	Max Memory Used: 40 MB	Init Duration: 187.05 ms	
+BunCompileSpike-Baseline-AotLayer #7 REPORT RequestId: f83c6ae0-e6d5-4107-9669-a87d3e2ce458	Duration: 25.30 ms	Billed Duration: 212 ms	Memory Size: 512 MB	Max Memory Used: 40 MB	Init Duration: 186.25 ms	

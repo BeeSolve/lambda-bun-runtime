@@ -1,0 +1,167 @@
+
+✨  Synthesis time: 1.45s
+
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-file-publishing-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-deploy-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+BunCompileSpike-Compiled: start: Building BasicTrim/Code
+BunCompileSpike-Compiled: success: Built BasicTrim/Code
+BunCompileSpike-Compiled: start: Building BasicFull/Code
+BunCompileSpike-Compiled: success: Built BasicFull/Code
+BunCompileSpike-Compiled: start: Building InitErrTrim/Code
+BunCompileSpike-Compiled: success: Built InitErrTrim/Code
+BunCompileSpike-Compiled: start: Publishing BasicTrim/Code (488952773846-eu-central-1-93ac1b9a)
+BunCompileSpike-Compiled: start: Building StreamTrim/Code
+BunCompileSpike-Compiled: success: Built StreamTrim/Code
+BunCompileSpike-Compiled: start: Publishing StreamTrim/Code (488952773846-eu-central-1-3ba67f36)
+BunCompileSpike-Compiled: start: Publishing BasicFull/Code (488952773846-eu-central-1-2969f39d)
+BunCompileSpike-Compiled: start: Building StreamFull/Code
+BunCompileSpike-Compiled: success: Built StreamFull/Code
+BunCompileSpike-Compiled: start: Publishing StreamFull/Code (488952773846-eu-central-1-5612b44b)
+BunCompileSpike-Compiled: start: Publishing InitErrTrim/Code (488952773846-eu-central-1-37c2b3d2)
+BunCompileSpike-Compiled: start: Building BunCompileSpike-Compiled Template
+BunCompileSpike-Compiled: success: Built BunCompileSpike-Compiled Template
+BunCompileSpike-Compiled: start: Publishing BunCompileSpike-Compiled Template (488952773846-eu-central-1-fb450ca7)
+BunCompileSpike-Baseline: start: Building Layer/Layer/Code
+BunCompileSpike-Baseline: success: Built Layer/Layer/Code
+BunCompileSpike-Baseline: start: Publishing Layer/Layer/Code (488952773846-eu-central-1-4fe90bfd)
+BunCompileSpike-Baseline: start: Building Basic/Code
+BunCompileSpike-Baseline: success: Built Basic/Code
+BunCompileSpike-Baseline: start: Publishing Basic/Code (488952773846-eu-central-1-4d68ee07)
+BunCompileSpike-Baseline: start: Building InitErr/Code
+BunCompileSpike-Baseline: success: Built InitErr/Code
+BunCompileSpike-Baseline: start: Building Stream/Code
+BunCompileSpike-Baseline: success: Built Stream/Code
+BunCompileSpike-Compiled: success: Published BunCompileSpike-Compiled Template (488952773846-eu-central-1-fb450ca7)
+BunCompileSpike-Baseline: start: Publishing InitErr/Code (488952773846-eu-central-1-59d39d3d)
+BunCompileSpike-Baseline: start: Building BunCompileSpike-Baseline Template
+BunCompileSpike-Baseline: success: Built BunCompileSpike-Baseline Template
+BunCompileSpike-Baseline: success: Published InitErr/Code (488952773846-eu-central-1-59d39d3d)
+BunCompileSpike-Baseline: start: Publishing Stream/Code (488952773846-eu-central-1-eff777a3)
+BunCompileSpike-Baseline: success: Published Basic/Code (488952773846-eu-central-1-4d68ee07)
+BunCompileSpike-Baseline: start: Publishing BunCompileSpike-Baseline Template (488952773846-eu-central-1-e625b6b7)
+BunCompileSpike-Baseline: success: Published Stream/Code (488952773846-eu-central-1-eff777a3)
+BunCompileSpike-Baseline: success: Published BunCompileSpike-Baseline Template (488952773846-eu-central-1-e625b6b7)
+BunCompileSpike-Compiled: success: Published StreamTrim/Code (488952773846-eu-central-1-3ba67f36)
+BunCompileSpike-Compiled: success: Published BasicTrim/Code (488952773846-eu-central-1-93ac1b9a)
+BunCompileSpike-Baseline: success: Published Layer/Layer/Code (488952773846-eu-central-1-4fe90bfd)
+BunCompileSpike-Baseline
+BunCompileSpike-Compiled: success: Published InitErrTrim/Code (488952773846-eu-central-1-37c2b3d2)
+current credentials could not be used to assume 'arn:aws:iam::488952773846:role/cdk-hnb659fds-deploy-role-488952773846-eu-central-1', but are for the right account. Proceeding anyway.
+BunCompileSpike-Baseline: creating CloudFormation changeset...
+BunCompileSpike-Compiled: success: Published BasicFull/Code (488952773846-eu-central-1-2969f39d)
+BunCompileSpike-Compiled: success: Published StreamFull/Code (488952773846-eu-central-1-5612b44b)
+BunCompileSpike-Baseline: deploying... [1/2]
+BunCompileSpike-Baseline |  0/15 | 11:40:00 PM | REVIEW_IN_PROGRESS      | AWS::CloudFormation::Stack | BunCompileSpike-Baseline User Initiated
+BunCompileSpike-Baseline |  0/15 | 11:40:08 PM | CREATE_IN_PROGRESS      | AWS::CloudFormation::Stack | BunCompileSpike-Baseline User Initiated
+BunCompileSpike-Baseline |  0/15 | 11:40:10 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | Stream/ServiceRole (StreamServiceRole0320C77C) 
+BunCompileSpike-Baseline |  0/15 | 11:40:10 PM | CREATE_IN_PROGRESS      | AWS::Lambda::LayerVersion  | Layer/Layer (LayerA7B50CFA) 
+BunCompileSpike-Baseline |  0/15 | 11:40:10 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | BasicLogs (BasicLogsD86E6502) 
+BunCompileSpike-Baseline |  0/15 | 11:40:10 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | InitErr/ServiceRole (InitErrServiceRole8DE656EB) 
+BunCompileSpike-Baseline |  0/15 | 11:40:10 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | StreamLogs (StreamLogs696A0987) 
+BunCompileSpike-Baseline |  0/15 | 11:40:10 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | Basic/ServiceRole (BasicServiceRoleE0280B58) 
+BunCompileSpike-Baseline |  0/15 | 11:40:10 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | InitErrLogs (InitErrLogsD1AA19E9) 
+BunCompileSpike-Baseline |  0/15 | 11:40:10 PM | CREATE_IN_PROGRESS      | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata) 
+BunCompileSpike-Baseline |  0/15 | 11:40:11 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | StreamLogs (StreamLogs696A0987) Resource creation Initiated
+BunCompileSpike-Baseline |  0/15 | 11:40:11 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | BasicLogs (BasicLogsD86E6502) Resource creation Initiated
+BunCompileSpike-Baseline |  0/15 | 11:40:11 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | InitErrLogs (InitErrLogsD1AA19E9) Resource creation Initiated
+BunCompileSpike-Baseline |  0/15 | 11:40:11 PM | CREATE_IN_PROGRESS      | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata) Resource creation Initiated
+BunCompileSpike-Baseline |  1/15 | 11:40:11 PM | CREATE_COMPLETE         | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata) 
+BunCompileSpike-Baseline |  1/15 | 11:40:11 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | InitErr/ServiceRole (InitErrServiceRole8DE656EB) Resource creation Initiated
+BunCompileSpike-Baseline |  1/15 | 11:40:11 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | Basic/ServiceRole (BasicServiceRoleE0280B58) Resource creation Initiated
+BunCompileSpike-Baseline |  1/15 | 11:40:11 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | Stream/ServiceRole (StreamServiceRole0320C77C) Resource creation Initiated
+BunCompileSpike-Baseline |  2/15 | 11:40:20 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | StreamLogs (StreamLogs696A0987) 
+BunCompileSpike-Baseline |  2/15 | 11:40:20 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | BasicLogs (BasicLogsD86E6502) Eventual consistency check initiated
+BunCompileSpike-Baseline |  3/15 | 11:40:20 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | InitErrLogs (InitErrLogsD1AA19E9) 
+BunCompileSpike-Baseline |  4/15 | 11:40:20 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | BasicLogs (BasicLogsD86E6502) 
+BunCompileSpike-Baseline |  4/15 | 11:40:25 PM | CREATE_IN_PROGRESS      | AWS::Lambda::LayerVersion  | Layer/Layer (LayerA7B50CFA) Resource creation Initiated
+BunCompileSpike-Baseline |  5/15 | 11:40:26 PM | CREATE_COMPLETE         | AWS::Lambda::LayerVersion  | Layer/Layer (LayerA7B50CFA) 
+BunCompileSpike-Baseline |  6/15 | 11:40:27 PM | CREATE_COMPLETE         | AWS::IAM::Role             | Basic/ServiceRole (BasicServiceRoleE0280B58) 
+BunCompileSpike-Baseline |  7/15 | 11:40:27 PM | CREATE_COMPLETE         | AWS::IAM::Role             | InitErr/ServiceRole (InitErrServiceRole8DE656EB) 
+BunCompileSpike-Baseline |  8/15 | 11:40:27 PM | CREATE_COMPLETE         | AWS::IAM::Role             | Stream/ServiceRole (StreamServiceRole0320C77C) 
+BunCompileSpike-Baseline |  8/15 | 11:40:28 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | Basic (Basic107BED86) 
+BunCompileSpike-Baseline |  8/15 | 11:40:28 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | InitErr (InitErr6DC49A2A) 
+BunCompileSpike-Baseline |  8/15 | 11:40:28 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | Stream (Stream790BDEE4) 
+BunCompileSpike-Baseline |  8/15 | 11:40:29 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | InitErr (InitErr6DC49A2A) Resource creation Initiated
+BunCompileSpike-Baseline |  8/15 | 11:40:29 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | Basic (Basic107BED86) Resource creation Initiated
+BunCompileSpike-Baseline |  8/15 | 11:40:29 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | Stream (Stream790BDEE4) Resource creation Initiated
+BunCompileSpike-Baseline |  9/15 | 11:40:36 PM | CREATE_COMPLETE         | AWS::Lambda::Function      | InitErr (InitErr6DC49A2A) 
+BunCompileSpike-Baseline | 10/15 | 11:40:36 PM | CREATE_COMPLETE         | AWS::Lambda::Function      | Stream (Stream790BDEE4) 
+BunCompileSpike-Baseline | 11/15 | 11:40:36 PM | CREATE_COMPLETE         | AWS::Lambda::Function      | Basic (Basic107BED86) 
+BunCompileSpike-Baseline | 11/15 | 11:40:37 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | Stream/invoke-function (Streaminvokefunction9D375F5E) 
+BunCompileSpike-Baseline | 11/15 | 11:40:37 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Url           | Stream/FunctionUrl (StreamFunctionUrl247B0B76) 
+BunCompileSpike-Baseline | 11/15 | 11:40:37 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | Stream/invoke-function-url (StreaminvokefunctionurlF4735CFB) 
+BunCompileSpike-Baseline | 11/15 | 11:40:37 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | Stream/invoke-function (Streaminvokefunction9D375F5E) Resource creation Initiated
+BunCompileSpike-Baseline | 11/15 | 11:40:37 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Permission    | Stream/invoke-function-url (StreaminvokefunctionurlF4735CFB) Resource creation Initiated
+BunCompileSpike-Baseline | 12/15 | 11:40:38 PM | CREATE_COMPLETE         | AWS::Lambda::Permission    | Stream/invoke-function (Streaminvokefunction9D375F5E) 
+BunCompileSpike-Baseline | 12/15 | 11:40:38 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Url           | Stream/FunctionUrl (StreamFunctionUrl247B0B76) Resource creation Initiated
+BunCompileSpike-Baseline | 13/15 | 11:40:38 PM | CREATE_COMPLETE         | AWS::Lambda::Permission    | Stream/invoke-function-url (StreaminvokefunctionurlF4735CFB) 
+BunCompileSpike-Baseline | 14/15 | 11:40:38 PM | CREATE_COMPLETE         | AWS::Lambda::Url           | Stream/FunctionUrl (StreamFunctionUrl247B0B76) 
+BunCompileSpike-Baseline | 15/15 | 11:40:39 PM | CREATE_COMPLETE         | AWS::CloudFormation::Stack | BunCompileSpike-Baseline 
+
+✅  BunCompileSpike-Baseline
+
+✨  Deployment time: 34.77s
+
+Outputs:
+BunCompileSpike-Baseline.StreamUrl = https://erl2rwrnstrb3h5gqncyortuni0npfkk.lambda-url.eu-central-1.on.aws/
+Stack ARN:
+arn:aws:cloudformation:eu-central-1:488952773846:stack/BunCompileSpike-Baseline/81a4c010-fc05-11f1-9a7f-0afffa0f0821
+BunCompileSpike-Compiled
+BunCompileSpike-Compiled: creating CloudFormation changeset...
+BunCompileSpike-Compiled: deploying... [2/2]
+BunCompileSpike-Compiled |  0/23 | 11:40:43 PM | REVIEW_IN_PROGRESS      | AWS::CloudFormation::Stack | BunCompileSpike-Compiled User Initiated
+BunCompileSpike-Compiled |  0/23 | 11:40:51 PM | CREATE_IN_PROGRESS      | AWS::CloudFormation::Stack | BunCompileSpike-Compiled User Initiated
+BunCompileSpike-Compiled |  0/23 | 11:40:53 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | StreamFullLogs (StreamFullLogs527A7893) 
+BunCompileSpike-Compiled |  0/23 | 11:40:53 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | StreamFull/ServiceRole (StreamFullServiceRoleE6761CAA) 
+BunCompileSpike-Compiled |  0/23 | 11:40:53 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | BasicTrimLogs (BasicTrimLogsB5086646) 
+BunCompileSpike-Compiled |  0/23 | 11:40:53 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | BasicFull/ServiceRole (BasicFullServiceRole83F73E46) 
+BunCompileSpike-Compiled |  0/23 | 11:40:53 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | StreamTrim/ServiceRole (StreamTrimServiceRole9798DD08) 
+BunCompileSpike-Compiled |  0/23 | 11:40:53 PM | CREATE_IN_PROGRESS      | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata) 
+BunCompileSpike-Compiled |  0/23 | 11:40:53 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | BasicFullLogs (BasicFullLogsA9F0D10B) 
+BunCompileSpike-Compiled |  0/23 | 11:40:53 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | InitErrTrim/ServiceRole (InitErrTrimServiceRoleD67F2F8F) 
+BunCompileSpike-Compiled |  0/23 | 11:40:53 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | BasicTrim/ServiceRole (BasicTrimServiceRoleF6254A1B) 
+BunCompileSpike-Compiled |  0/23 | 11:40:53 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | StreamTrimLogs (StreamTrimLogs97350B45) 
+BunCompileSpike-Compiled |  0/23 | 11:40:53 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | InitErrTrimLogs (InitErrTrimLogs9E753FB8) 
+BunCompileSpike-Compiled |  0/23 | 11:40:53 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | StreamFullLogs (StreamFullLogs527A7893) Resource creation Initiated
+BunCompileSpike-Compiled |  0/23 | 11:40:54 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | BasicFullLogs (BasicFullLogsA9F0D10B) Resource creation Initiated
+BunCompileSpike-Compiled |  0/23 | 11:40:54 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | BasicTrimLogs (BasicTrimLogsB5086646) Resource creation Initiated
+BunCompileSpike-Compiled |  0/23 | 11:40:54 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | StreamTrimLogs (StreamTrimLogs97350B45) Resource creation Initiated
+BunCompileSpike-Compiled |  0/23 | 11:40:54 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | InitErrTrimLogs (InitErrTrimLogs9E753FB8) Resource creation Initiated
+BunCompileSpike-Compiled |  0/23 | 11:40:54 PM | CREATE_IN_PROGRESS      | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata) Resource creation Initiated
+BunCompileSpike-Compiled |  1/23 | 11:40:54 PM | CREATE_COMPLETE         | AWS::CDK::Metadata         | CDKMetadata/Default (CDKMetadata) 
+BunCompileSpike-Compiled |  1/23 | 11:40:54 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | InitErrTrim/ServiceRole (InitErrTrimServiceRoleD67F2F8F) Resource creation Initiated
+BunCompileSpike-Compiled |  1/23 | 11:40:54 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | StreamFull/ServiceRole (StreamFullServiceRoleE6761CAA) Resource creation Initiated
+BunCompileSpike-Compiled |  1/23 | 11:40:54 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | StreamTrim/ServiceRole (StreamTrimServiceRole9798DD08) Resource creation Initiated
+BunCompileSpike-Compiled |  1/23 | 11:40:54 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | BasicFull/ServiceRole (BasicFullServiceRole83F73E46) Resource creation Initiated
+BunCompileSpike-Compiled |  1/23 | 11:40:54 PM | CREATE_IN_PROGRESS      | AWS::IAM::Role             | BasicTrim/ServiceRole (BasicTrimServiceRoleF6254A1B) Resource creation Initiated
+BunCompileSpike-Compiled |  1/23 | 11:41:02 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | BasicFullLogs (BasicFullLogsA9F0D10B) Eventual consistency check initiated
+BunCompileSpike-Compiled |  1/23 | 11:41:02 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | StreamFullLogs (StreamFullLogs527A7893) Eventual consistency check initiated
+BunCompileSpike-Compiled |  1/23 | 11:41:02 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | StreamTrimLogs (StreamTrimLogs97350B45) Eventual consistency check initiated
+BunCompileSpike-Compiled |  1/23 | 11:41:02 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | BasicTrimLogs (BasicTrimLogsB5086646) Eventual consistency check initiated
+BunCompileSpike-Compiled |  1/23 | 11:41:02 PM | CREATE_IN_PROGRESS      | AWS::Logs::LogGroup        | InitErrTrimLogs (InitErrTrimLogs9E753FB8) Eventual consistency check initiated
+BunCompileSpike-Compiled |  2/23 | 11:41:02 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | StreamFullLogs (StreamFullLogs527A7893) 
+BunCompileSpike-Compiled |  3/23 | 11:41:02 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | BasicFullLogs (BasicFullLogsA9F0D10B) 
+BunCompileSpike-Compiled |  4/23 | 11:41:02 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | StreamTrimLogs (StreamTrimLogs97350B45) 
+BunCompileSpike-Compiled |  5/23 | 11:41:02 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | InitErrTrimLogs (InitErrTrimLogs9E753FB8) 
+BunCompileSpike-Compiled |  6/23 | 11:41:03 PM | CREATE_COMPLETE         | AWS::Logs::LogGroup        | BasicTrimLogs (BasicTrimLogsB5086646) 
+BunCompileSpike-Compiled |  7/23 | 11:41:10 PM | CREATE_COMPLETE         | AWS::IAM::Role             | StreamFull/ServiceRole (StreamFullServiceRoleE6761CAA) 
+BunCompileSpike-Compiled |  8/23 | 11:41:10 PM | CREATE_COMPLETE         | AWS::IAM::Role             | InitErrTrim/ServiceRole (InitErrTrimServiceRoleD67F2F8F) 
+BunCompileSpike-Compiled |  9/23 | 11:41:10 PM | CREATE_COMPLETE         | AWS::IAM::Role             | StreamTrim/ServiceRole (StreamTrimServiceRole9798DD08) 
+BunCompileSpike-Compiled | 10/23 | 11:41:10 PM | CREATE_COMPLETE         | AWS::IAM::Role             | BasicFull/ServiceRole (BasicFullServiceRole83F73E46) 
+BunCompileSpike-Compiled | 11/23 | 11:41:10 PM | CREATE_COMPLETE         | AWS::IAM::Role             | BasicTrim/ServiceRole (BasicTrimServiceRoleF6254A1B) 
+BunCompileSpike-Compiled | 11/23 | 11:41:11 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | StreamFull (StreamFull6B537831) 
+BunCompileSpike-Compiled | 11/23 | 11:41:11 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | StreamTrim (StreamTrim40619727) 
+BunCompileSpike-Compiled | 11/23 | 11:41:11 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | BasicFull (BasicFull21A714A6) 
+BunCompileSpike-Compiled | 11/23 | 11:41:11 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | InitErrTrim (InitErrTrimB35A40DF) 
+BunCompileSpike-Compiled | 11/23 | 11:41:11 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | BasicTrim (BasicTrimEEDBEEFC) 
+BunCompileSpike-Compiled | 11/23 | 11:41:12 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | StreamFull (StreamFull6B537831) Resource creation Initiated
+BunCompileSpike-Compiled | 11/23 | 11:41:12 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | BasicFull (BasicFull21A714A6) Resource creation Initiated
+BunCompileSpike-Compiled | 11/23 | 11:41:12 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | InitErrTrim (InitErrTrimB35A40DF) Resource creation Initiated
+BunCompileSpike-Compiled | 11/23 | 11:41:12 PM | CREATE_IN_PROGRESS      | AWS::Lambda::Function      | BasicTrim (BasicTrimEEDBEEFC) Resource creation Initiated
